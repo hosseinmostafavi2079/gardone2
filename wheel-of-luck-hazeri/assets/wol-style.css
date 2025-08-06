@@ -1,0 +1,37 @@
+/* استایل گردونه شانس */
+#wol-register-form, #wol-wheel-container, #wol-result-message {
+    margin: 20px auto;
+    max-width: 400px;
+    direction: rtl;
+    font-family: Vazirmatn, Tahoma, sans-serif;
+}
+#wol-register-form input, #wol-register-form button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+#wol-register-form button {
+    background: #ff9800;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+#wol-register-form button:hover {
+    background: #e65100;
+}
+#wol-result-message {
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #388e3c;
+    margin-top: 20px;
+}
+@media (max-width: 500px) {
+    #wol-register-form, #wol-wheel-container {
+        max-width: 98vw;
+    }
+}
