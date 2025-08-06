@@ -1,0 +1,47 @@
+:root {
+  --wol-main-color: #f39c12;
+}
+#wol-hazeri-container {
+  max-width: 420px;
+  margin: 30px auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+  padding: 24px 18px;
+  direction: rtl;
+  font-family: inherit;
+}
+#wol-hazeri-register-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  text-align: right;
+}
+#wol-hazeri-register-form input {
+  width: 100%;
+  margin-bottom: 14px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  text-align: right;
+}
+#wol-hazeri-register-form button, #wol-spin-btn {
+  background: var(--wol-main-color);
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 8px;
+  width: 100%;
+}
+#wol-form-message, #wol-prize-message {
+  margin-top: 10px;
+  color: #e74c3c;
+  text-align: right;
+}
+#wol-wheel-section {
+  margin-top: 24px;
+  text-align: center;
+}
